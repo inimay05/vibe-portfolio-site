@@ -1,0 +1,26 @@
+---
+export interface Props {
+  title: string;
+  summary: string;
+  tag?: string;
+}
+
+const { title, summary, tag } = Astro.props;
+---
+
+<article class="flex flex-col justify-between rounded-3xl border border-neutral-200 bg-white px-5 py-5 transition-shadow hover:shadow-[0_18px_40px_rgba(0,0,0,0.06)]">
+  <header class="mb-3">
+    {tag && (
+      <p class="mb-2 inline-flex rounded-full border border-neutral-900 px-2 py-0.5 text-[0.6rem] font-heading uppercase tracking-[0.18em]">
+        {tag}
+      </p>
+    )}
+    <h3 class="font-heading text-base font-bold uppercase tracking-[0.18em]">
+      {title}
+    </h3>
+  </header>
+  <p class="text-xs leading-relaxed text-neutral-800">
+    {summary}
+  </p>
+</article>
+

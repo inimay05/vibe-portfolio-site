@@ -1,0 +1,51 @@
+---
+const id = 'newsletter-email';
+---
+
+<section
+  aria-labelledby="newsletter-heading"
+  class="mt-8 rounded-3xl border border-neutral-200 bg-neutral-50 px-6 py-8 md:px-8 md:py-10"
+>
+  <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+    <div class="max-w-md">
+      <h2
+        id="newsletter-heading"
+        class="font-heading text-lg font-bold uppercase tracking-[0.18em]"
+      >
+        Weekly Newsletter Placeholder
+      </h2>
+      <p class="mt-3 text-sm leading-relaxed text-neutral-800">
+        Short description about Yamini&apos;s weekly newsletter goes here. Replace this text with a
+        one or two sentence value-focused pitch later.
+      </p>
+    </div>
+
+    <form
+      class="flex w-full max-w-md flex-col gap-3 md:flex-row"
+      method="post"
+      action="#"
+    >
+      <label class="sr-only" for={id}>
+        Email address
+      </label>
+      <input
+        id={id}
+        name="email"
+        type="email"
+        required
+        placeholder="you@example.com"
+        class="w-full rounded-full border border-neutral-300 bg-white px-4 py-2.5 text-sm outline-none ring-0 placeholder:text-neutral-400 focus:border-violentRed focus:ring-2 focus:ring-violentRed/30"
+      />
+      <button
+        type="submit"
+        class="primary-button primary-button--accent w-full md:w-auto"
+      >
+        Join the newsletter
+      </button>
+    </form>
+  </div>
+  <p class="mt-3 text-[0.7rem] text-neutral-500">
+    This form is a placeholder only. Wire it up to your preferred email service later.
+  </p>
+</section>
+

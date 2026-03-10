@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const projects = [
+  {
+    title: 'Placeholder project title one',
+    summary:
+      'High-level description for project one goes here. Replace with a short summary of what the project is, why it exists, and what makes it interesting.',
+    tag: 'In progress'
+  },
+  {
+    title: 'Placeholder project title two',
+    summary:
+      'Another sample description. Use this slot to talk about outcomes, problems solved, or what Yamini learned while working on it.',
+    tag: 'Case study'
+  },
+  {
+    title: 'Placeholder project title three',
+    summary:
+      'This card can eventually link to a detailed write-up, live demo, or repository. For now, it simply marks where that content will live.',
+    tag: 'Experiment'
+  }
+];
+---
+
+<BaseLayout
+  title="Projects — Yamini Portfolio (Placeholder)"
+  description="Placeholder projects page for Yamini's portfolio. Swap these cards with real projects, case studies, and experiments."
+>
+  <section class="section">
+    <h1 class="section-heading">Projects &amp; experiments placeholder</h1>
+    <p class="section-body">
+      Display Yamini&apos;s key projects here. Each card below is a placeholder you can replace
+      with a real title, summary, and optional tag that describes the type of work.
+    </p>
+  </section>
+
+  <section class="section">
+    <div class="grid gap-5 md:grid-cols-2">
+      {projects.map((project) => (
+        <ProjectCard {...project} />
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-heading">Stay close to new work</h2>
+    <p class="section-body">
+      Use this final section to invite visitors to follow along with Yamini&apos;s projects via
+      the weekly newsletter. Swap this copy with your own small pitch later.
+    </p>
+    <NewsletterForm />
+  </section>
+</BaseLayout>
+

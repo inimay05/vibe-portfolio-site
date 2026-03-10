@@ -1,0 +1,51 @@
+---
+const links = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/projects', label: 'Projects' }
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="border-b border-neutral-200">
+  <div class="mx-auto flex max-w-content items-center justify-between px-6 py-5">
+    <a href="/" class="flex items-baseline gap-2 text-sm font-heading uppercase tracking-[0.18em]">
+      <span class="inline-block h-2 w-2 rounded-full bg-violentRed" aria-hidden="true" />
+      <span>Yamini &mdash; Portfolio</span>
+    </a>
+
+    <nav aria-label="Primary" class="text-xs font-body uppercase tracking-[0.16em]">
+      <ul class="flex gap-6">
+        {links.map((link) => {
+          const isActive =
+            link.href === '/'
+              ? currentPath === '/'
+              : currentPath.startsWith(link.href);
+          return (
+            <li>
+              <a
+                href={link.href}
+                class={[
+                  'relative pb-1 transition-colors hover:text-violentRed',
+                  isActive ? 'text-violentRed' : 'text-neutral-800'
+                ]}
+                aria-current={isActive ? 'page' : undefined}
+              >
+                {link.label}
+                <span
+                  class={[
+                    'pointer-events-none absolute inset-x-0 -bottom-0.5 h-[2px] origin-center transform rounded-full bg-violentRed transition-transform',
+                    isActive ? 'scale-x-100' : 'scale-x-0'
+                  ]}
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  </div>
+</header>
+

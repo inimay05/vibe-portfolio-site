@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<BaseLayout
+  title="Yamini — Minimal Portfolio Home"
+  description="Placeholder home page for Yamini's minimal portfolio. Introduce Yamini, highlight current focus, and drive visitors to subscribe to the weekly newsletter."
+>
+  <section class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+    <div class="max-w-xl">
+      <p class="mb-4 text-xs font-heading uppercase tracking-[0.25em] text-neutral-500">
+        Portfolio &bull; Placeholder Copy
+      </p>
+      <h1 class="font-heading text-3xl font-bold uppercase tracking-[0.22em] md:text-4xl">
+        Yamini — concise intro headline goes here
+      </h1>
+      <p class="mt-5 text-sm leading-relaxed text-neutral-800 md:text-base">
+        Replace this paragraph with a sharp one or two sentence introduction to Yamini. Mention
+        what he does, what he&apos;s excited about, and who this site is for. Keep it focused and
+        human.
+      </p>
+      <div class="mt-7 flex flex-wrap items-center gap-4">
+        <a href="#newsletter" class="primary-button primary-button--accent">
+          Subscribe to the newsletter
+        </a>
+        <a href="/projects" class="primary-button">
+          Browse placeholder projects
+        </a>
+      </div>
+      <p class="mt-4 text-[0.75rem] text-neutral-500">
+        All text, images, and labels on this site are placeholders. Swap everything for real
+        content once you&apos;re ready.
+      </p>
+    </div>
+
+    <div class="h-52 w-full max-w-xs flex-1 rounded-3xl border border-dashed border-neutral-300 bg-neutral-50 md:h-64">
+      <div class="flex h-full items-center justify-center px-6 text-center text-[0.75rem] text-neutral-500">
+        Placeholder area for a simple portrait, graphic, or logo arrangement that visually
+        represents Yamini.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">Quick snapshot placeholder</div>
+    <div class="section-body space-y-3">
+      <p>
+        Use this block for a short, scannable overview of Yamini&apos;s focus areas, current
+        projects, or specialties. For now it&apos;s generic filler text you should fully replace
+        later.
+      </p>
+      <p>
+        Consider three or four bullets or a concise paragraph that gives visitors immediate
+        context about what to expect from the rest of the site.
+      </p>
+    </div>
+  </section>
+
+  <section id="newsletter" class="section">
+    <NewsletterForm />
+  </section>
+</BaseLayout>
+
